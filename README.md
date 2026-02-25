@@ -4,7 +4,7 @@
 
 # Last updated
 
-- 24-02-2026
+- 25-02-2026
 
 # Source code
 dotnet-10-dapper-sqlite-crud-api
@@ -34,7 +34,7 @@ dotnet run
 
 Create a self contained build for production at the remote server / traditionel web hotel
 
-dotnet publish webapi.csproj --configuration Release --runtime win-x86 --self-contained
+p
 
 Upload the build to remote server ( without SQLite DB )
 
